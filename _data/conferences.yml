@@ -70,6 +70,19 @@
   lat: 28.5383
   lng: -81.3792
 
+- name: DASC
+  description: IEEE/AIAA Digital Avionics Systems Conference
+  year: 2027
+  link: https://dasconline.org/2027/authors/call-for-papers
+  abstract_deadline: "2027-01-31 23:59"
+  deadline:
+    - "2027-05-09 23:59"
+  date: "September 12-17 2027"
+  place: Belfast, Northern Ireland, UK
+  lat: 54.5973
+  lng: -5.9301
+  comment: "Camera-ready deadline July 7, 2027. Submission times are unspecified; countdowns use the site's default end-of-day AoE."
+
 - name: ICNS
   description: Integrated Communications, Navigation and Surveillance Conference
   year: 2027
